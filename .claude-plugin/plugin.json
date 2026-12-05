@@ -1,0 +1,21 @@
+{
+  "name": "adopt-or-build",
+  "displayName": "Adopt or Build",
+  "version": "1.0.0",
+  "description": "Vets templates, packages, plugins and services with tiered evidence before an agent adopts them",
+  "author": {
+    "name": "Agung Smaraputra",
+    "url": "https://github.com/Smaraputra"
+  },
+  "homepage": "https://github.com/Smaraputra/adopt-or-build",
+  "repository": "https://github.com/Smaraputra/adopt-or-build",
+  "license": "MIT",
+  "keywords": [
+    "adoption",
+    "vetting",
+    "dependencies",
+    "supply-chain",
+    "due-diligence",
+    "npm"
+  ]
+}
