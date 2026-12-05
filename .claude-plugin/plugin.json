@@ -1,7 +1,7 @@
 {
   "name": "adopt-or-build",
   "displayName": "Adopt or Build",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Vets templates, packages, plugins and services with tiered evidence before an agent adopts them",
   "author": {
     "name": "Agung Smaraputra",

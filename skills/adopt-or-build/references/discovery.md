@@ -113,7 +113,7 @@ gh api -X GET search/repositories \
 
 ## Verify every package name before writing an install command
 
-Models invent package names, and attackers register the invented ones ("slopsquatting"). A 2026 measurement found frontier models hallucinate names in roughly 5 to 6 percent of cases (arXiv 2605.17062). An earlier study (USENIX Security 2025) found about 20 percent of sampled LLM code referenced a package that did not exist.
+Models invent package names, and attackers register the invented ones ("slopsquatting"). A 2025 study of 16 models over 576,000 code samples found that on average 5.2 percent of the packages commercial models named did not exist, and 21.7 percent for open-source models (Spracklen et al., USENIX Security 2025). A 2026 replication on five frontier models, checked against the live PyPI and npm registries, measured 3.6 to 5.0 percent of package mentions (arXiv 2605.17062 v4).
 
 Before an install command appears in any answer:
 

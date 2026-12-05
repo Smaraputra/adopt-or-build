@@ -109,7 +109,7 @@ These are not automatic rejections. They are decisions the user makes, so stop a
 | "The base is LGPL, so the rebrand is fine" | Every module shipped alongside carries its own license. OCA `server-brand` is AGPL-3.0 at repo level and mixes AGPL-3 and LGPL-3 modules. |
 | "GitHub says MIT" | GitHub reports one repo-level license. Folder splits (coss: AGPL root, MIT `apps/ui` declared only in its README and manifest) and Commons Clause terms (React Bits, reported as NOASSERTION) sit below it. |
 | "The demo is tomorrow, skip the checks" | Apply the demo rule above. Tier 1 rows still run for everything installed. Skipping them entirely is never covered. |
-| "I know this package name" | Models invent package names in roughly 5 percent of suggestions. Look it up on the registry before writing an install command. |
+| "I know this package name" | Frontier models still invent 3.6 to 5.0 percent of the package names they mention (2026 measurement). Look it up on the registry before writing an install command. |
 | "It's the official SDK" | Official SDKs go stale (Midtrans) or ship without a license file (xendit-node). Check them like any other package. |
 | "We'll just fork it" | A fork is the costliest integration mode. Try config, extension points, and patches first. |
 
